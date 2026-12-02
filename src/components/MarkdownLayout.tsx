@@ -34,11 +34,11 @@ function processHtmlAndExtractTOC(html: string, dict: any) {
     return `<${tag} id="${id}"${attrs}>${cleanContent} <a href="#toc" class="back-to-toc" title="↩">↩</a></${tag}>`;
   });
 
-  // Fix image paths for GitHub Pages subpath
-  processedHtml = processedHtml.replace(/<img\s+([^>]*?)src="(\/[^"]+)"/gi, '<img $1src="/bornbytheword-blog$2"');
+  // Fix image paths for GitHub Pages subpath (avoid double-prefixing /bornbytheword-blog)
+  processedHtml = processedHtml.replace(/<img\s+([^>]*?)src="(\/(?!\/|bornbytheword-blog(?:\/|$))[^"]+)"/gi, '<img $1src="/bornbytheword-blog$2"');
   
-  // Fix internal links for GitHub Pages subpath (e.g. href="/penal-substitution")
-  processedHtml = processedHtml.replace(/href="(\/[^"]+)"/gi, 'href="/bornbytheword-blog$1"');
+  // Fix internal links for GitHub Pages subpath (avoid double-prefixing /bornbytheword-blog)
+  processedHtml = processedHtml.replace(/href="(\/(?!\/|bornbytheword-blog(?:\/|$))[^"]+)"/gi, 'href="/bornbytheword-blog$1"');
 
   const firstH2Match = processedHtml.match(/<h2[^>]*id="heading-/i);
   let htmlBeforeFirstH2 = processedHtml;

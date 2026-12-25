@@ -65,6 +65,15 @@ export default async function Sidebar({ lang = 'ar' }: { lang?: string }) {
                 🗺️ أطلس سفر التكوين التفاعلي (الخريطة والأنسال)
               </a>
             </li>
+            <li>
+              <a
+                href="/bornbytheword-blog/timeline/"
+                className="sidebar-link"
+                style={{ fontWeight: 'bold', fontSize: '1.08rem', color: 'var(--primary)' }}
+              >
+                ⏳ الخط الزمني لتاريخ الفداء والتاريخ البشري
+              </a>
+            </li>
           </ul>
         </div>
       )}

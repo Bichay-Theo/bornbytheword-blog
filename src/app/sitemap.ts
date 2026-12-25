@@ -28,6 +28,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: `${baseUrl}/atlas/`,
       lastModified: new Date(),
     },
+    {
+      url: `${baseUrl}/timeline/`,
+      lastModified: new Date(),
+    },
     ...postUrls,
     ...pageUrls,
   ];

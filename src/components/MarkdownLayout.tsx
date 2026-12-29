@@ -40,6 +40,9 @@ function processHtmlAndExtractTOC(html: string, dict: any) {
   // Fix internal links for GitHub Pages subpath (avoid double-prefixing /bornbytheword-blog)
   processedHtml = processedHtml.replace(/href="(\/(?!\/|bornbytheword-blog(?:\/|$))[^"]+)"/gi, 'href="/bornbytheword-blog$1"');
 
+  // Normalize bare relative post slug links (no scheme, no leading /, no #) to /bornbytheword-blog/<slug>
+  processedHtml = processedHtml.replace(/href="([a-zA-Z0-9][a-zA-Z0-9_-]*(?:[?#][^"]*)?)"/gi, 'href="/bornbytheword-blog/$1"');
+
   const firstH2Match = processedHtml.match(/<h2[^>]*id="heading-/i);
   let htmlBeforeFirstH2 = processedHtml;
   let htmlAfterFirstH2 = '';

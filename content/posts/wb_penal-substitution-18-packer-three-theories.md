@@ -1,7 +1,7 @@
 ---
 title: "الكفارة البدلية (١٨): نظريات الكفارة الثلاث.. أين نقف؟"
 date: "2026-09-06T00:00:00Z"
-slug: "penal-substitution-18-three-theories"
+slug: "wb_penal-substitution-18-packer-three-theories"
 labels: ["الكفارة البدلية"]
 ---
 ![الكفارة البدلية (١٨): نظريات الكفارة الثلاث.. أين نقف؟](/images/posts/wb_penal-substitution-18-packer-three-theories.png)

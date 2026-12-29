@@ -1,7 +1,7 @@
 ---
 title: "الذكاء الاصطناعي والإنسان العتيق: تأمل في لغة التخاطب"
 date: "2026-07-25"
-slug: "ai-and-the-old-man-theological-reflection"
+slug: "ai-and-the-old-man"
 labels: ["تأملات"]
 ---
 

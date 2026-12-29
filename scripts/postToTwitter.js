@@ -3,11 +3,24 @@ const path = require('path');
 const matter = require('gray-matter');
 const { TwitterApi } = require('twitter-api-v2');
 
+function fileNameToRouteSlug(fileName) {
+  return fileName
+    .replace(/\.md$/, '')
+    .replace(/\.(am|sw|shi|kab|tmh|mas|yo)$/, '')
+    .replace(/\s+/g, '-');
+}
+
 async function main() {
   const filePath = process.argv[2];
   if (!filePath) {
     console.error('Error: No file path provided.');
     process.exit(1);
+  }
+
+  // Skip translated non-Arabic files so Twitter workflow only posts Arabic primary articles
+  if (/\.(am|sw|shi|kab|tmh|mas|yo)\.md$/.test(filePath)) {
+    console.log(`Skipping translated post: ${filePath}`);
+    process.exit(0);
   }
 
   const fullPath = path.resolve(process.cwd(), filePath);
@@ -18,9 +31,10 @@ async function main() {
 
   const fileContent = fs.readFileSync(fullPath, 'utf8');
   const { data, content } = matter(fileContent);
+  const routeSlug = fileNameToRouteSlug(path.basename(fullPath));
 
-  if (!data.title || !data.slug) {
-    console.error('Error: Missing title or slug in frontmatter.');
+  if (!data.title) {
+    console.error('Error: Missing title in frontmatter.');
     process.exit(1);
   }
 
@@ -35,29 +49,38 @@ async function main() {
   const rwClient = client.readWrite;
 
   const blogBaseUrl = 'https://bichay-theo.github.io/bornbytheword-blog';
-  const postUrl = `${blogBaseUrl}/${data.slug}`;
+  const postUrl = `${blogBaseUrl}/${routeSlug}`;
 
   // Extract a short excerpt from the content
-  const paragraphs = content.split('\n')
-    .map(p => p.trim())
-    .filter(p => p.length > 0 && !p.startsWith('#') && !p.startsWith('>') && !p.startsWith('!') && !p.startsWith('<') && !p.startsWith('-') && !p.startsWith('*'));
-  
+  const paragraphs = content
+    .split('\n')
+    .map((p) => p.trim())
+    .filter(
+      (p) =>
+        p.length > 0 &&
+        !p.startsWith('#') &&
+        !p.startsWith('>') &&
+        !p.startsWith('!') &&
+        !p.startsWith('<') &&
+        !p.startsWith('-') &&
+        !p.startsWith('*')
+    );
+
   let excerpt = '';
-  const substantialParagraph = paragraphs.find(p => p.length > 100);
+  const substantialParagraph = paragraphs.find((p) => p.length > 100);
   const targetParagraph = substantialParagraph || (paragraphs.length > 0 ? paragraphs[0] : null);
 
   if (targetParagraph) {
-    let rawText = targetParagraph.replace(/\[(.*?)\]\(.*?\)/g, '$1').replace(/<[^>]*>?/gm, '');
+    const rawText = targetParagraph.replace(/\[(.*?)\]\(.*?\)/g, '$1').replace(/<[^>]*>?/gm, '');
     excerpt = rawText.length > 180 ? rawText.substring(0, 177) + '...' : rawText;
   }
 
   const tweetText = `مقال لاهوتي جديد: ${data.title}\n\n${excerpt ? excerpt + '\n\n' : ''}لقراءة الدراسة كاملة تفضل بزيارة المدونة:\n${postUrl}`;
 
-  let mediaIds = [];
+  const mediaIds = [];
 
   // Upload image if it exists
   if (data.image) {
-    // Frontmatter image path: "/images/file.png". Local path: "public/images/file.png"
     const imageLocalPath = path.join(process.cwd(), 'public', data.image.replace(/^\//, ''));
     if (fs.existsSync(imageLocalPath)) {
       try {

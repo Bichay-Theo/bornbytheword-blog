@@ -1,64 +1,90 @@
 import os
 import glob
 import re
+from urllib.parse import unquote
 
 content_dir = r"C:\Users\Boaz\.gemini\antigravity\scratch\bornbytheword-blog\content"
 public_dir = r"C:\Users\Boaz\.gemini\antigravity\scratch\bornbytheword-blog\public"
 
-all_md_files = glob.glob(os.path.join(content_dir, '**', '*.md'), recursive=True)
+LANGS = {"am", "sw", "shi", "kab", "tmh", "mas", "yo"}
 
-valid_slugs = set()
+all_md_files = glob.glob(os.path.join(content_dir, "**", "*.md"), recursive=True)
+
+valid_post_slugs = set()
+valid_page_slugs = set()
 arabic_posts = set()
 translations = []
 
-# Gather valid slugs
 for f in all_md_files:
     basename = os.path.basename(f)
-    if basename.endswith('.draft'): continue
-    
-    # Check if translation
-    m = re.match(r'(.*)\.([a-z]{2,3})\.md$', basename)
-    if m:
+    if basename.endswith(".draft"):
+        continue
+    is_page = os.path.basename(os.path.dirname(f)) == "pages"
+
+    m = re.match(r"(.*)\.([a-z]{2,3})\.md$", basename)
+    if m and m.group(2) in LANGS:
         slug, lang = m.groups()
-        translations.append((f, slug, lang))
-        valid_slugs.add(slug)
+        if not is_page:
+            translations.append((f, slug, lang))
+            valid_post_slugs.add(slug)
+        else:
+            valid_page_slugs.add(slug)
     else:
-        # Arabic or base file
-        slug = basename.replace('.md', '')
-        arabic_posts.add(slug)
-        valid_slugs.add(slug)
+        slug = basename[:-3].replace(" ", "-")
+        if not is_page:
+            arabic_posts.add(slug)
+            valid_post_slugs.add(slug)
+        else:
+            valid_page_slugs.add(slug)
 
 errors = []
 
-# Check translations have base Arabic post
 for f, slug, lang in translations:
     if slug not in arabic_posts:
-        errors.append(f"[Translation Error] Translation {os.path.basename(f)} has no base Arabic post for slug '{slug}'")
+        errors.append(
+            f"[Translation Error] Translation {os.path.basename(f)} has no base Arabic post for slug '{slug}'"
+        )
 
-# Check links and images in all files
-img_pattern = re.compile(r'!\[.*?\]\((/images/[^\)]+)\)')
-link_pattern = re.compile(r'\[.*?\]\((/[a-zA-Z0-9\-_]+)\)')
+link_re = re.compile(r"(!?\[[^\]]*\])\(([^)]+)\)|(?:href|src)=[\"']([^\"']+)[\"']")
+STATIC_ROUTES = {"/", "/atlas", "/atlas/", "/timeline", "/timeline/"} | {f"/{l}" for l in LANGS} | {f"/{l}/" for l in LANGS}
 
-for f in all_md_files:
-    with open(f, 'r', encoding='utf-8') as file:
+for f in sorted(all_md_files):
+    with open(f, "r", encoding="utf-8") as file:
         content = file.read()
-    
-    # Check images
-    for img_path in img_pattern.findall(content):
-        # img_path might have URL params or anchors, strip them
-        clean_path = img_path.split('?')[0].split('#')[0]
-        # Remove leading slash to join with public_dir
-        local_path = os.path.join(public_dir, clean_path.lstrip('/'))
-        if not os.path.exists(local_path):
-            errors.append(f"[Image Error] Missing image '{img_path}' in {os.path.basename(f)}")
-            
-    # Check internal links
-    for link_path in link_pattern.findall(content):
-        slug = link_path.lstrip('/')
-        # Exclude known root/lang links or external
-        if slug in ['am', 'sw', 'shi', 'kab', 'tmh', 'mas', '']: continue
-        if slug not in valid_slugs:
-            errors.append(f"[Link Error] Broken internal link '{link_path}' in {os.path.basename(f)}")
+    rel_name = os.path.relpath(f, content_dir)
+
+    for m in link_re.finditer(content):
+        is_img = bool(m.group(1) and m.group(1).startswith("!"))
+        url = (m.group(2) or m.group(3) or "").strip()
+        if not url or url.startswith(("#", "mailto:", "logosref:")):
+            continue
+        if url.startswith("https://bichay-theo.github.io/bornbytheword-blog"):
+            url = url[len("https://bichay-theo.github.io/bornbytheword-blog"):] or "/"
+        elif url.startswith(("http://", "https://")):
+            continue
+        if url.startswith("/bornbytheword-blog"):
+            url = url[len("/bornbytheword-blog"):] or "/"
+
+        clean = unquote(url.split("#")[0].split("?")[0]).strip()
+        if not clean:
+            continue
+
+        if is_img or clean.startswith("/images/"):
+            local_path = os.path.join(public_dir, clean.lstrip("/"))
+            if not os.path.exists(local_path):
+                errors.append(f"[Image Error] Missing image '{url}' in {rel_name}")
+        elif not clean.startswith("/"):
+            errors.append(f"[Relative Link Error] Missing leading '/' on '{url}' in {rel_name}")
+        else:
+            if clean in STATIC_ROUTES:
+                continue
+            stripped = clean.strip("/")
+            if stripped.startswith("p/"):
+                page_slug = stripped[2:]
+                if page_slug not in valid_page_slugs:
+                    errors.append(f"[Link Error] Broken page link '{url}' in {rel_name}")
+            elif stripped not in valid_post_slugs:
+                errors.append(f"[Link Error] Broken internal link '{url}' in {rel_name}")
 
 if not errors:
     print("All checks passed! No broken links or missing images found.")
@@ -66,3 +92,4 @@ else:
     print("Found errors:")
     for e in errors:
         print(e)
+    raise SystemExit(1)

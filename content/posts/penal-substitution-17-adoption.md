@@ -3,10 +3,10 @@ title: "الكفارة البدلية (١٧): التبني.. من ساحة ال�
 date: "2026-09-06T00:00:00Z"
 slug: "penal-substitution-17-adoption"
 labels: ["الكفارة البدلية"]
-image: "/images/penal-substitution-17-adoption.png"
+image: "/images/posts/wb_penal-substitution-17-adoption.png"
 ---
 
-![الكفارة البدلية (١٧): التبني.. من ساحة القضاء إلى بهو القصر العائلي](/images/penal-substitution-17-adoption.png)
+![الكفارة البدلية (١٧): التبني.. من ساحة القضاء إلى بهو القصر العائلي](/images/posts/wb_penal-substitution-17-adoption.png)
 
 > «وَلَكِنْ لَمَّا جَاءَ مِلْءُ الزَّمَانِ، أَرْسَلَ اللهُ ابْنَهُ مَوْلُودًا مِنِ امْرَأَةٍ، مَوْلُودًا تَحْتَ النَّامُوسِ، لِيَفْتَدِيَ الَّذِينَ تَحْتَ النَّامُوسِ، لِنَنَالَ التَّبَنِّيَ.» (غَلاَطِيَّة ٤ : ٤-٥).
 

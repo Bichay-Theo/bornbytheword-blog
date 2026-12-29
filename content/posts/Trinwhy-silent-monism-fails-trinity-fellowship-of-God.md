@@ -2,7 +2,7 @@
 title: "سلسلة أسرار الشركة الأزلية (٣): لماذا لا تكفي الوحدانية الصامتة؟"
 date: "2026-03-28T12:00:00.000Z"
 updated: "2026-03-27T22:19:28.877-07:00"
-slug: "Trinwhy-silent-monism-fails-trinity-fellowship of God"
+slug: "Trinwhy-silent-monism-fails-trinity-fellowship-of-God"
 labels: ["الثالوث والصفات"]
 ---
 

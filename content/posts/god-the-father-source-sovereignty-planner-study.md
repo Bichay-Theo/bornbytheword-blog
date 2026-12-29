@@ -76,7 +76,7 @@ labels: ["الثالوث والصفات"]
 
 ---
 **اقرأ أيضاً في سلسلة الثالوث والصفات الإلهية:**
-- [سلسلة أسرار الشركة الأزلية (٣): لماذا لا تكفي الوحدانية الصامتة؟](/Trinwhy-silent-monism-fails-trinity-fellowship of God)
+- [سلسلة أسرار الشركة الأزلية (٣): لماذا لا تكفي الوحدانية الصامتة؟](/Trinwhy-silent-monism-fails-trinity-fellowship-of-God)
 - [سلسلة أسرار الشركة الأزلية (٦): يسوع المسيح.. إعلان الذات وعصمة الفادي](/jesus-christ-divine-revelation-and-sinlessness-study)
 - [سلسلة أسرار الشركة الأزلية (٨): الروح القدس.. الأقنوم الثالث وسر الانبثاق](/holy-spirit-third-person-eternal-procession-study)
 - [سلسلة أسرار الشركة الأزلية (٩): عَمَلُ الرُّوحِ فِي المُؤْمِنِ.. السُّكْنَى وَالمَعْمُودِيَّةُ وَالامْتِلَاءُ](/holy-spirit-indwelling-baptism-filling-study)

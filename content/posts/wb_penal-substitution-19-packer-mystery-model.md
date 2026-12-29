@@ -1,7 +1,7 @@
 ---
 title: "الكفارة البدلية (١٩): نموذج السر.. كيف نصف ما يفوق العقل؟"
 date: "2026-09-06T00:00:00Z"
-slug: "penal-substitution-19-mystery-model"
+slug: "wb_penal-substitution-19-packer-mystery-model"
 labels: ["الكفارة البدلية"]
 ---
 ![الكفارة البدلية (١٩): نموذج السر.. كيف نصف ما يفوق العقل؟](/images/posts/wb_penal-substitution-19-packer-mystery-model.png)
@@ -60,7 +60,7 @@ labels: ["الكفارة البدلية"]
 **اقرأ أيضاً في سلسلة الكفارة البدلية:**
 - [الكفارة البدلية (١٦): التبرير (٢).. التبادل العظيم بين خطايانا وبر المسيح](/penal-substitution-16-justification-2)
 - [الكفارة البدلية (١٧): التبني.. من قاعة المحكمة إلى حضن الآب](/penal-substitution-17-adoption)
-- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/penal-substitution-18-three-theories)
+- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/wb_penal-substitution-18-packer-three-theories)
 
 </div>
 

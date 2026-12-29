@@ -1,7 +1,7 @@
 ---
 title: "الكفارة البدلية (٢١): هل الصليب يجعل الخلاص «ممكناً» أم «مضموناً»؟"
 date: "2026-09-06T00:00:00Z"
-slug: "penal-substitution-21-salvation-love"
+slug: "wb_penal-substitution-21-packer-salvation-love"
 labels: ["الكفارة البدلية"]
 ---
 ![الكفارة البدلية (٢١): هل الصليب يجعل الخلاص «ممكناً» أم «مضموناً»؟](/images/posts/wb_penal-substitution-21-packer-salvation-love.png)
@@ -54,9 +54,9 @@ labels: ["الكفارة البدلية"]
 <div class="read-also-section">
 
 **اقرأ أيضاً في سلسلة الكفارة البدلية:**
-- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/penal-substitution-18-three-theories)
-- [الكفارة البدلية (١٩): ج. آي. باكر ونموذج السر.. كيف نصف ما يفوق العقل؟](/penal-substitution-19-mystery-model)
-- [الكفارة البدلية (٢٠): ج. آي. باكر.. كيف يكون عقاب بريء من أجل مذنبين عدلاً؟](/penal-substitution-20-retribution-solidarity)
+- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/wb_penal-substitution-18-packer-three-theories)
+- [الكفارة البدلية (١٩): ج. آي. باكر ونموذج السر.. كيف نصف ما يفوق العقل؟](/wb_penal-substitution-19-packer-mystery-model)
+- [الكفارة البدلية (٢٠): ج. آي. باكر.. كيف يكون عقاب بريء من أجل مذنبين عدلاً؟](/wb_penal-substitution-20-packer-retribution-solidarity)
 
 </div>
 

@@ -1,7 +1,7 @@
 ---
 title: "الكفارة البدلية (٢٠): كيف يكون عقاب بريء من أجل مذنبين عدلاً؟"
 date: "2026-09-06T00:00:00Z"
-slug: "penal-substitution-20-retribution-solidarity"
+slug: "wb_penal-substitution-20-packer-retribution-solidarity"
 labels: ["الكفارة البدلية"]
 ---
 ![الكفارة البدلية (٢٠): كيف يكون عقاب بريء من أجل مذنبين عدلاً؟](/images/posts/wb_penal-substitution-20-packer-retribution-solidarity.png)
@@ -55,8 +55,8 @@ labels: ["الكفارة البدلية"]
 
 **اقرأ أيضاً في سلسلة الكفارة البدلية:**
 - [الكفارة البدلية (١٧): التبني.. من قاعة المحكمة إلى حضن الآب](/penal-substitution-17-adoption)
-- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/penal-substitution-18-three-theories)
-- [الكفارة البدلية (١٩): ج. آي. باكر ونموذج السر.. كيف نصف ما يفوق العقل؟](/penal-substitution-19-mystery-model)
+- [الكفارة البدلية (١٨): ج. آي. باكر ونظريات الكفارة الثلاث.. أين نقف؟](/wb_penal-substitution-18-packer-three-theories)
+- [الكفارة البدلية (١٩): ج. آي. باكر ونموذج السر.. كيف نصف ما يفوق العقل؟](/wb_penal-substitution-19-packer-mystery-model)
 
 </div>
 

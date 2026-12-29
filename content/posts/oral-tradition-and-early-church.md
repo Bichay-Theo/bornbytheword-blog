@@ -1,7 +1,7 @@
 ---
 title: "سِرُّ \"التَّقْلِيدِ الشَّفَوِيِّ\": بَيْنَ إِثْبَاتِ الْهُوِيَّةِ وَفَهْمِ الْكَنِيسَةِ الْمُبَكِّرَةِ"
 date: "2026-07-09"
-slug: "the-secret-of-oral-tradition-identity-and-early-church"
+slug: "oral-tradition-and-early-church"
 labels: ["دراسات"] 
 ---
 

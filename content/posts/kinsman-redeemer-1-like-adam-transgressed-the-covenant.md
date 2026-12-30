@@ -4,6 +4,8 @@ date: "2026-11-11"
 slug: "kinsman-redeemer-1-like-adam-transgressed-the-covenant"
 labels: ["شريعة الولي الفادي", "الرأس العهدي", "لاهوت العهود", "الكفارة البدلية"]
 image: "/images/posts/kinsman-redeemer-1-like-adam-transgressed-the-covenant.png"
+youtubeId: "nWRYEYFJhsE"
+youtubePlaylistId: "PLKnnj5R3bYmE"
 ---
 
 ![سلسلة شريعة الولي الفادي (١): «كآدم تعدوا العهد» — الرأسية العهدية وأصل الأزمة الفدائية](/images/posts/kinsman-redeemer-1-like-adam-transgressed-the-covenant.png)

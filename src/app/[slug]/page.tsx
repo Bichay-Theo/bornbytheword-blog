@@ -80,6 +80,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           tocTitle="محتويات المقال" 
           relatedPosts={relatedPosts}
           slug={post.slug}
+          youtubeId={post.youtubeId}
+          youtubePlaylistId={post.youtubePlaylistId}
         />
       </main>
     </div>

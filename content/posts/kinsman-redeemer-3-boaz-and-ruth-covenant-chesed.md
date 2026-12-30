@@ -4,6 +4,8 @@ date: "2026-11-21"
 slug: "kinsman-redeemer-3-boaz-and-ruth-covenant-chesed"
 labels: ["شريعة الولي الفادي", "الرأس العهدي", "لاهوت العهود", "الكفارة البدلية"]
 image: "/images/posts/kinsman-redeemer-3-boaz-and-ruth-covenant-chesed.png"
+youtubeId: "AiS4T2MgaMs"
+youtubePlaylistId: "PLKnnj5R3bYmE"
 ---
 
 ![سلسلة شريعة الولي الفادي (٣): «مبارك الرب الذي لم يعدمك ولياً» — بوعز وراعوث من إفراغ موآب إلى نسب داود والمسيح](/images/posts/kinsman-redeemer-3-boaz-and-ruth-covenant-chesed.png)

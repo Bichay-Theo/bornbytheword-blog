@@ -16,6 +16,8 @@ export interface BlogPost {
   updated: string;
   slug: string;
   labels: string[];
+  youtubeId?: string;
+  youtubePlaylistId?: string;
 }
 
 export interface BlogPage {
@@ -121,6 +123,8 @@ export async function getPosts(lang: string = 'ar'): Promise<BlogPost[]> {
       published: matterResult.data.date || new Date().toISOString(),
       updated: matterResult.data.updated || matterResult.data.date || new Date().toISOString(),
       labels: matterResult.data.labels || [],
+      youtubeId: matterResult.data.youtubeId || undefined,
+      youtubePlaylistId: matterResult.data.youtubePlaylistId || undefined,
       content: contentHtml,
     };
   }));

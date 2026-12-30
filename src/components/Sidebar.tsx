@@ -74,6 +74,17 @@ export default async function Sidebar({ lang = 'ar' }: { lang?: string }) {
                 ⏳ الخط الزمني لتاريخ الفداء والتاريخ البشري
               </a>
             </li>
+            <li>
+              <a
+                href="https://www.youtube.com/@BornByTheWordAr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sidebar-link"
+                style={{ fontWeight: 'bold', fontSize: '1.08rem', color: 'var(--primary)' }}
+              >
+                🎬 القناة المرئية على يوتيوب
+              </a>
+            </li>
           </ul>
         </div>
       )}

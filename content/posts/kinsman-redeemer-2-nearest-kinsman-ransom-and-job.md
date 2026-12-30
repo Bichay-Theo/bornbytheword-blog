@@ -4,6 +4,8 @@ date: "2026-11-18"
 slug: "kinsman-redeemer-2-nearest-kinsman-ransom-and-job"
 labels: ["شريعة الولي الفادي", "الرأس العهدي", "لاهوت العهود", "الكفارة البدلية"]
 image: "/images/posts/kinsman-redeemer-2-nearest-kinsman-ransom-and-job.png"
+youtubeId: "6ZeCVIDn0oI"
+youtubePlaylistId: "PLKnnj5R3bYmE"
 ---
 
 ![سلسلة شريعة الولي الفادي (٢): «وليه الأقرب إليه» — شريعة الفكاك وثمن الفدية وصرخة أيوب](/images/posts/kinsman-redeemer-2-nearest-kinsman-ransom-and-job.png)

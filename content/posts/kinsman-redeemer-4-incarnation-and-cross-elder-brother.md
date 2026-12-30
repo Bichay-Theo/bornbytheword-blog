@@ -4,6 +4,8 @@ date: "2026-12-01"
 slug: "kinsman-redeemer-4-incarnation-and-cross-elder-brother"
 labels: ["شريعة الولي الفادي", "الرأس العهدي", "لاهوت العهود", "الكفارة البدلية"]
 image: "/images/posts/kinsman-redeemer-4-incarnation-and-cross-elder-brother.png"
+youtubeId: "B4gAzdRPjJA"
+youtubePlaylistId: "PLKnnj5R3bYmE"
 ---
 
 ![سلسلة شريعة الولي الفادي (٤): «لا يستحي أن يدعوهم إخوة» — التجسد والصليب والأخ البكر يدفع ثمن الفدية](/images/posts/kinsman-redeemer-4-incarnation-and-cross-elder-brother.png)

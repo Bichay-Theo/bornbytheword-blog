@@ -4,6 +4,8 @@ date: "2026-12-04"
 slug: "kinsman-redeemer-5-marriage-of-the-lamb-and-restored-inheritance"
 labels: ["شريعة الولي الفادي", "الرأس العهدي", "لاهوت العهود", "الكفارة البدلية"]
 image: "/images/posts/kinsman-redeemer-5-marriage-of-the-lamb-and-restored-inheritance.png"
+youtubeId: "36SqL2yBFks"
+youtubePlaylistId: "PLKnnj5R3bYmE"
 ---
 
 ![سلسلة شريعة الولي الفادي (٥): «لأن عرس الخروف قد جاء» — الميراث المسترد واتحاد الكنيسة بعريسها الفادي](/images/posts/kinsman-redeemer-5-marriage-of-the-lamb-and-restored-inheritance.png)

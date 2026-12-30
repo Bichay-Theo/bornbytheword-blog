@@ -63,6 +63,8 @@ interface MarkdownLayoutProps {
   showToc?: boolean;
   lang?: string;
   slug?: string;
+  youtubeId?: string;
+  youtubePlaylistId?: string;
 }
 
 import ImageZoom from './ImageZoom';
@@ -70,6 +72,7 @@ import BackToTop from './BackToTop';
 import SocialShare from './SocialShare';
 import RelatedPosts from './RelatedPosts';
 import NewsletterForm from './NewsletterForm';
+import YouTubeEpisodeCard from './YouTubeEpisodeCard';
 
 interface RelatedPost {
   slug: string;
@@ -77,7 +80,7 @@ interface RelatedPost {
   published?: string;
 }
 
-export default function MarkdownLayout({ title, date, content, tocTitle, showToc = true, relatedPosts, lang = 'ar', slug }: MarkdownLayoutProps & { relatedPosts?: RelatedPost[] }) {
+export default function MarkdownLayout({ title, date, content, tocTitle, showToc = true, relatedPosts, lang = 'ar', slug, youtubeId, youtubePlaylistId }: MarkdownLayoutProps & { relatedPosts?: RelatedPost[] }) {
   const dict = getDictionary(lang as Locale);
   const finalTocTitle = tocTitle || dict.toc;
   const { processedHtml, htmlBeforeFirstH2, htmlAfterFirstH2, toc } = processHtmlAndExtractTOC(content, dict);
@@ -122,6 +125,14 @@ export default function MarkdownLayout({ title, date, content, tocTitle, showToc
                 )}
               </div>
             </header>
+          )}
+
+          {youtubeId && (
+            <YouTubeEpisodeCard
+              youtubeId={youtubeId}
+              playlistId={youtubePlaylistId}
+              title={title}
+            />
           )}
 
           {htmlBeforeFirstH2 && (

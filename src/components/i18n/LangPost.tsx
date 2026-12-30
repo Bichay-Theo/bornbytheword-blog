@@ -51,6 +51,8 @@ export default async function LangPost({ slug, lang }: { slug: string, lang: Loc
           relatedPosts={relatedPosts}
           lang={lang}
           slug={post.slug}
+          youtubeId={post.youtubeId}
+          youtubePlaylistId={post.youtubePlaylistId}
         />
       </main>
     </div>
